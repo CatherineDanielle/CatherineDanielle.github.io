@@ -316,6 +316,11 @@ export const steps = [
 ]
 
 // ---------------------------------------------------------------- testimonials
+//
+// CURRENTLY OFF. The section is hidden until real quotes exist.
+// To turn it back on: fill in quote/name/role below, rename
+// src/components/Testimonials.jsx.unused back to .jsx, then re-add the
+// import and <Testimonials /> to src/App.jsx (between Approach and Contact).
 
 export const testimonials = {
   intro: 'What people who worked with me say.',

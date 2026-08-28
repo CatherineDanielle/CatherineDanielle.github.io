@@ -5,7 +5,6 @@ import Projects from './components/Projects.jsx'
 import Experience from './components/Experience.jsx'
 import Stack from './components/Stack.jsx'
 import Approach from './components/Approach.jsx'
-import Testimonials from './components/Testimonials.jsx'
 import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
 import ProjectDetail from './components/ProjectDetail.jsx'
@@ -18,7 +17,6 @@ function Home() {
       <Experience />
       <Stack />
       <Approach />
-      <Testimonials />
       <Contact />
     </>
   )
