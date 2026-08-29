@@ -7,7 +7,7 @@ export const profile = {
   greeting: 'Hello World!',
   headline: "I build software to solve problems that matter.",
   bio:
-    "Computer Science student at BINUS University and Apple Developer Academy participant. I build iOS applications with Swift and SwiftUI, while also exploring AI, web development, and data-driven solutions. I enjoy turning problems into practical products through research, prototyping, development, and iteration.",
+    "I am a final year Computer Science student at BINUS University and a learner at Apple Developer Academy @ BINUS, Tangerang with a strong interest in iOS engineering. I build iOS applicaDons with SwiE and SwiEUI while exploring AI, web development, and data driven soluDons. I enjoy turning problems into pracDcal products wand with curiosity and perseverance, I strive to grow alongside experienced engineers, build meaningful products, and create impact through thoughIul and reliable technology.",
   email: 'cath.daniellee@gmail.com',
   phone: '+62 812 8052 6168',
   github: 'github.com/CatherineDanielle',
@@ -33,13 +33,6 @@ export const profile = {
   ],
 }
 
-// ---------------------------------------------------------------- projects
-
-// The rails, in order. `key` must match a project's `category`.
-// A rail with no matching projects is skipped, so nothing renders empty.
-// Screenshot frame is 992 x 496 CSS px (2:1). Export at 2x — 1984 x 992 —
-// and put the file in public/shots/. Then set `image` on the project below.
-// imageFit: 'cover' (default, crops to fill) or 'contain' (fits whole image).
 
 export const projectGroups = [
   { key: 'application', heading: 'Applications' },
@@ -64,7 +57,7 @@ export const projects = [
     tags: ['SwiftUI', 'ARKit', 'CoreML', 'Vision'],
     shot: 'The ARsemble assembly experience',
     image: '/ARsemble.png',
-    links: { repo: ''},
+    links: { repo: 'https://github.com/reynardamadeus/ARsemble'},
   },
 
   {
@@ -81,7 +74,7 @@ export const projects = [
     tags: ['SwiftUI', 'iOS', 'Storytelling'],
     shot: 'The Tale Me! storytelling experience',
     image: '/Tale-Me.png',
-    links: { repo: ''},
+    links: { repo: 'https://github.com/CatherineDanielle/sengkuyung'},
   },
 
   {
@@ -98,7 +91,7 @@ export const projects = [
     tags: ['SwiftUI', 'FoundationModels', 'iOS'],
     shot: 'The Hello Greta interface',
     image: '/Hello-Greta.png',
-    links: { repo: ''},
+    links: { repo: 'https://github.com/dhifanrazaqa/Lieblingsteam'},
   },
 
   {
@@ -115,7 +108,7 @@ export const projects = [
     tags: ['SwiftUI', 'Animation', 'AVFAudio'],
     shot: 'The main Cronch interaction',
     image: '/CRONCH.png',
-    links: { repo: ''},
+    links: { repo: '-'},
   },
 
   // ================================================================ WEB & AI
@@ -135,7 +128,7 @@ export const projects = [
     shot: 'The LENS logistics dashboard',
     image: '/LENS.png',
     shotShape: 'wide',
-    links: { repo: ''},
+    links: { repo: 'https://github.com/gabriellaawidd/AIC-Apel'},
   },
 
   {
@@ -152,7 +145,7 @@ export const projects = [
     tags: ['Python', 'LLM', 'RAG', 'NLP'],
     shot: 'The AI Sales Assistant WhatsApp conversation',
     image: '',
-    links: { repo: ''},
+    links: { repo: '- private project -'},
   },
 
   {
@@ -169,7 +162,7 @@ export const projects = [
     tags: ['React.js', 'Python', 'AI'],
     shot: 'The Nyenyakin web interface',
     image: '/Nyenyakin.png',
-    links: { repo: ''},
+    links: { repo: 'https://github.com/CatherineDanielle/Nyenyakin'},
   },
 ]
 
