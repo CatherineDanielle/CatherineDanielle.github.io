@@ -7,7 +7,7 @@ export const profile = {
   greeting: 'Hello World!',
   headline: "I build software to solve problems that matter.",
   bio:
-    "I am a final year Computer Science student at BINUS University and a learner at Apple Developer Academy @ BINUS, Tangerang with a strong interest in iOS engineering. I build iOS applicaDons with SwiE and SwiEUI while exploring AI, web development, and data driven soluDons. I enjoy turning problems into pracDcal products wand with curiosity and perseverance, I strive to grow alongside experienced engineers, build meaningful products, and create impact through thoughIul and reliable technology.",
+    "I am a final year Computer Science student at BINUS University and a learner at Apple Developer Academy @ BINUS, Tangerang with a strong interest in iOS engineering. I build iOS applications with Swift and SwiftUI while exploring AI, web development, and data driven solutions. I enjoy turning problems into practical products with curiosity and perseverance, I strive to grow alongside experienced engineers, build meaningful products, and create impact through thoughIul and reliable technology.",
   email: 'cath.daniellee@gmail.com',
   phone: '+62 812 8052 6168',
   github: 'github.com/CatherineDanielle',
