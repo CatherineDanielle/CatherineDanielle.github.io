@@ -3,7 +3,7 @@
 export const profile = {
   name: 'Catherine Danielle',
   role: 'iOS Developer',
-  status: 'Open to iOS Developer & IT Consulting opportunities',
+  status: 'Open to AI Engineering & iOS Developer',
   greeting: 'Hello World!',
   headline: "I build software to solve problems that matter.",
   bio:
@@ -23,12 +23,8 @@ export const profile = {
 
   cvs: [
     {
-      label: 'CV — IT Consultant',
-      file: '/CV-IT-Consultant.pdf',
-    },
-    {
-      label: 'CV — iOS Engineer',
-      file: '/CV-iOS-Engineering.pdf',
+      label: 'CV',
+      file: '/CV Catherine Danielle.pdf',
     },
   ],
 }
@@ -198,32 +194,6 @@ export const experience = [
     tags: ['Communication', 'Teaching', 'Problem Solving'],
   },
 
-  {
-    id: 'kmk',
-    role: 'General Treasurer',
-    org: 'Keluarga Mahasiswa Katolik, BINUS University',
-    period: 'Nov 2024 — Feb 2026',
-    place: 'Jakarta, Indonesia',
-    points: [
-      'Managed budgeting, financial records, and financial reporting for organizational activities',
-      'Served as treasurer for the Celestial Quest event',
-      'Supported fundraising activities for the Story of Love community program',
-    ],
-    tags: ['Budgeting', 'Financial Management', 'Coordination'],
-  },
-
-  {
-    id: 'tfi',
-    role: 'Volunteer Teacher',
-    org: 'Mengajar PAUD, TFI',
-    period: 'Oct 2023 — Dec 2023',
-    place: 'Jakarta, Indonesia',
-    points: [
-      'Taught early reading and writing in Indonesian and English to children aged 4–6',
-      'Collaborated with a team of five volunteers to prepare and deliver learning activities',
-    ],
-    tags: ['Teaching', 'Volunteering', 'Communication'],
-  },
 ]
 
 // ---------------------------------------------------------------- education
