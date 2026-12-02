@@ -10,7 +10,7 @@ export default function Contact() {
   ]
 
   return (
-    <Section id="contact" tinted label="Contact" title="Open to IT consulting and iOS engineering roles.">
+    <Section id="contact" tinted label="Contact" title="Open to IT consulting and iOS engineering roles, and freelance work.">
       <div className="contact">
         {items.map((i) => (
           <div className="ci" key={i.k}>

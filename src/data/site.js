@@ -2,12 +2,12 @@
 
 export const profile = {
   name: 'Catherine Danielle',
-  role: 'iOS Developer',
-  status: 'Open to AI Engineering & iOS Developer',
+  role: 'iOS Engineer',
+  status: 'Open to full-time roles from Jan 2027 & freelance work',
   greeting: 'Hello World!',
   headline: "I build software to solve problems that matter.",
   bio:
-    "I am a final year Computer Science student at BINUS University and a learner at Apple Developer Academy @ BINUS, Tangerang with a strong interest in iOS engineering. I build iOS applications with Swift and SwiftUI while exploring AI, web development, and data driven solutions. I enjoy turning problems into practical products with curiosity and perseverance, I strive to grow alongside experienced engineers, build meaningful products, and create impact through thoughIul and reliable technology.",
+    "Final year Computer Science student at BINUS University and Apple Developer Academy graduate. As Tech Lead of the 3 engineers in a 6-person team with 3 designers, I shipped Lilo to the App Store, owning the architecture from system design to release. I work across iOS (Swift, SwiftUI), AI (LLMs, RAG), and web, turning business needs into requirements, solution designs, and working systems, and explaining the trade-offs in plain language.",
   email: 'cath.daniellee@gmail.com',
   phone: '+62 812 8052 6168',
   github: 'github.com/CatherineDanielle',
@@ -33,11 +33,29 @@ export const profile = {
 export const projectGroups = [
   { key: 'application', heading: 'Applications' },
   { key: 'web-ai', heading: 'Web & AI' },
+  { key: 'product', heading: 'Product & Systems' },
 ]
 
 
 export const projects = [
   // ================================================================ APPLICATION
+
+  {
+    id: 'lilo',
+    ext: '.xcodeproj',
+    category: 'application',
+    summary:
+      'A private iPhone app where couples with different schedules share how their day feels through daily logs. Published on the App Store.',
+    file: 'Lilo',
+    meta: 'iOS · team of 6 (3 engineers, 3 designers) · Tech Lead & iOS Engineer',
+    title: 'Lilo',
+    body:
+      'Lilo is a private iPhone app where couples with different schedules share how their day feels, not just what they are doing, through a photo, a mood mascot, and a caption. Lilo was built by a 6-person team of 3 engineers and 3 designers. As Tech Lead of the engineers, working alongside the designers, I designed the solution end to end: the system architecture, a managed backend (Supabase and Cloudflare R2) chosen so the team could ship the MVP in under 2 months, and a PRD with acceptance criteria. I built the main Love tab, end-to-end push notifications for every new log, and an interactive widget that sends a nudge through App Intents without opening the app.',
+    tags: ['SwiftUI', 'WidgetKit', 'App Intents', 'APNs', 'Supabase', 'Cloudflare R2'],
+    shot: 'Lilo App Store screenshots',
+    image: '/Lilo.jpg',
+    links: { 'App Store': 'https://apps.apple.com/app/lilo-share-little-love/id6831424410' },
+  },
 
   {
     id: 'arsemble',
@@ -95,19 +113,36 @@ export const projects = [
     ext: '.xcodeproj',
     category: 'application',
     summary:
-      'An ASMR application designed around satisfying interactions, sound, and animation.',
+      'A solo iPhone app that makes crunchy-food ASMR hands-on: slice, scrape, and hear it, with synchronized audio and haptics.',
     file: 'Cronch',
     meta: 'iOS · ASMR · interaction',
     title: 'Cronch',
     body:
-      'Cronch is an ASMR iOS application focused on creating satisfying interactions through sound, animation, and visual feedback. The project explores how interaction details and animation can shape the overall experience of a mobile application.',
-    tags: ['SwiftUI', 'Animation', 'AVFAudio'],
+      'Cronch is a solo iOS app that turns passive crunchy-food ASMR videos into a hands-on experience: one finger slices, two fingers scrape, and slicing outside the food plays a knife sound, all with synchronized audio and haptic feedback.',
+    tags: ['SwiftUI', 'UIKit', 'AVFoundation', 'Haptics'],
     shot: 'The main Cronch interaction',
     image: '/CRONCH.png',
-    links: { repo: '-'},
+    links: {},
   },
 
   // ================================================================ WEB & AI
+
+  {
+    id: 'ai-sales-assistant',
+    ext: '.ai',
+    category: 'web-ai',
+    summary:
+      'A WhatsApp AI assistant that answers prospective customers from the business’s own knowledge through RAG.',
+    file: 'AISalesAssistant',
+    meta: 'AI · LLM · RAG · WhatsApp · personal project',
+    title: 'AI Sales Assistant',
+    body:
+      'AI Sales Assistant is a WhatsApp chatbot that answers prospective customers from the business’s own knowledge through Retrieval-Augmented Generation (RAG), so replies stay accurate to the business. I built the RAG component and the WhatsApp integration, and tested it end to end on a Meta Cloud API test number.',
+    tags: ['Python', 'LLM', 'RAG', 'Meta Cloud API'],
+    shot: 'The AI Sales Assistant WhatsApp conversation',
+    image: '',
+    links: {},
+  },
 
   {
     id: 'lens',
@@ -116,11 +151,11 @@ export const projects = [
     summary:
       'A logistics web platform that combines route optimization with cargo freshness monitoring.',
     file: 'LENS',
-    meta: 'Web · logistics · optimization',
+    meta: 'Web · cold chain logistics · team competition',
     title: 'LENS',
     body:
-      'LENS is a logistics web platform designed to support cold-chain transportation decisions. It combines route optimization with cargo freshness monitoring, helping users consider both delivery routes and the potential impact of transportation conditions on cargo quality. The project brings logistics data and decision-making into a single web interface.',
-    tags: ['React.js', 'Tailwind CSS', 'Python'],
+      'LENS is a logistics web platform designed to support cold-chain transportation decisions. It combines route optimization with cargo freshness monitoring, helping users consider both delivery routes and the potential impact of transportation conditions on cargo quality. Built for a team competition, where I built the frontend and the RAG component.',
+    tags: ['React.js', 'Vite', 'Tailwind CSS', 'RAG'],
     shot: 'The LENS logistics dashboard',
     image: '/LENS.png',
     shotShape: 'wide',
@@ -128,37 +163,39 @@ export const projects = [
   },
 
   {
-    id: 'ai-sales-assistant',
-    ext: '.ai',
-    category: 'web-ai',
-    summary:
-      'An AI-powered sales assistant that uses LLM and RAG to help respond to customer conversations through WhatsApp.',
-    file: 'AISalesAssistant',
-    meta: 'AI · LLM · RAG · WhatsApp',
-    title: 'AI Sales Assistant',
-    body:
-      'AI Sales Assistant is an AI-powered chatbot designed to support sales conversations through WhatsApp. It uses a Large Language Model combined with Retrieval-Augmented Generation (RAG) to provide responses based on relevant business information. The system is designed to help handle customer questions and repetitive conversations more efficiently.',
-    tags: ['Python', 'LLM', 'RAG', 'NLP'],
-    shot: 'The AI Sales Assistant WhatsApp conversation',
-    image: '',
-    links: { repo: '- private project -'},
-  },
-
-  {
     id: 'nyenyakin',
     ext: '.web',
     category: 'web-ai',
     summary:
-      'A web-based AI application designed to provide an interactive experience through intelligent assistance.',
+      'A web app that classifies sleep quality (Good/Bad) from Pittsburgh Sleep Quality Index (PSQI) answers.',
     file: 'Nyenyakin',
-    meta: 'Web · AI',
+    meta: 'Web · machine learning · class project',
     title: 'Nyenyakin',
     body:
-      'Nyenyakin is a web-based AI application that combines a web interface with AI-powered functionality. The project explores how AI can be integrated into a web product to create a more interactive and useful user experience.',
-    tags: ['React.js', 'Python', 'AI'],
+      'Nyenyakin is a class project web app that classifies a user’s sleep quality as Good or Bad from their Pittsburgh Sleep Quality Index (PSQI) answers. To avoid data leakage, the model is trained on the raw PSQI answers, and I compared Random Forest, SVM, and XGBoost.',
+    tags: ['Python', 'XGBoost', 'Flask', 'React.js'],
     shot: 'The Nyenyakin web interface',
     image: '/Nyenyakin.png',
     links: { repo: 'https://github.com/CatherineDanielle/Nyenyakin'},
+  },
+
+  // ================================================================ PRODUCT & SYSTEMS
+
+  {
+    id: 'tulog',
+    ext: '.prd',
+    category: 'product',
+    summary:
+      'Product discovery, PRD, and IT architecture for a lesson-logging app for private tutors.',
+    file: 'Tulog',
+    meta: 'Product discovery · PRD · IT architecture · individual',
+    title: 'Tulog',
+    body:
+      'Tulog started from the documentation pain points of private tutors who teach 3–5 students a day and must report progress to parents. I mapped those pain points, set a design target of logging one lesson in under 2 minutes, and wrote the PRD and high-level IT architecture for a focused v1 (on-device storage, no login), explicitly scoping out a parent portal, automated parent replies, and payments.',
+    tags: ['Product Discovery', 'PRD', 'IT Architecture'],
+    shot: 'The Tulog PRD and architecture',
+    image: '',
+    links: {},
   },
 ]
 
@@ -167,17 +204,17 @@ export const projects = [
 export const experience = [
   {
     id: 'academy',
-    role: 'Apple Developer Academy Participant',
+    role: 'Junior iOS Developer',
     org: 'Apple Developer Academy @ BINUS',
-    period: '2026 — Present',
+    period: 'Mar 2026 — Dec 2026',
     place: 'Tangerang, Indonesia',
     points: [
-      'Develop iOS applications using Swift and SwiftUI through individual and team-based challenges',
-      'Work with Apple frameworks including ARKit, Core ML, Vision, Speech, WidgetKit, Foundation Models, SwiftData, and AVFAudio',
-      'Collaborate across research, ideation, design, development, testing, and iteration',
-      'Participate in mentoring, code audits, design audits, and technical discussions throughout the development process',
+      'Built five iOS and iPadOS apps in Swift and SwiftUI, solo and in teams, using ARKit, Core ML, Vision, AVFoundation, WidgetKit, App Intents, and Foundation Models',
+      'Ran full product cycles from expert interviews and competitor analysis to design, development, testing, and pitching to mentors and reviewers',
+      'Tech Lead on the final project, Lilo: led the 3 engineers in a 6-person team with 3 designers, owned the architecture, and shipped it to the App Store',
+      'Took part in mentoring, code audits, design audits, and technical discussions throughout development',
     ],
-    tags: ['Swift', 'SwiftUI', 'iOS', 'ARKit', 'CoreML'],
+    tags: ['Swift', 'SwiftUI', 'iOS', 'WidgetKit', 'App Intents', 'Supabase'],
   },
 
   {
@@ -187,13 +224,25 @@ export const experience = [
     period: 'Jan 2025 — Present',
     place: 'Jakarta, Indonesia',
     points: [
-      'Teach Mathematics, English, and Physics to students with different learning needs',
-      'Explain complex concepts through structured and easy-to-understand approaches',
-      'Track student progress and communicate learning development with parents',
+      'Teach Phonics, English, Mathematics, and Physics to 3–5 students daily, from kindergarten to high school',
+      'Assess each student’s learning needs and design structured programs across three curricula',
+      'Report each student’s progress to parents in plain language',
     ],
     tags: ['Communication', 'Teaching', 'Problem Solving'],
   },
 
+  {
+    id: 'kmk',
+    role: 'General Treasurer · Public Relations',
+    org: 'Keluarga Mahasiswa Katolik (KMK) BINUS University',
+    period: 'Nov 2024 — Feb 2026',
+    place: 'Jakarta, Indonesia',
+    points: [
+      'General Treasurer (2025/2026): managed budgeting, financial records, and reporting across seven regions',
+      'Public Relations (2024/2025): managed communications with KMK members and with internal and external student organizations',
+    ],
+    tags: ['Budgeting', 'Financial Reporting', 'Communication'],
+  },
 ]
 
 // ---------------------------------------------------------------- education
@@ -202,44 +251,45 @@ export const education = {
   school: 'BINUS University',
   degree: 'Bachelor of Computer Science',
   focus: 'Intelligent Systems',
-  period: 'Sept 2023 — Present',
-  gpa: '3.71 / 4.00',
+  period: 'Sept 2023 — Aug 2027 (expected)',
+  gpa: '3.66 / 4.00',
 }
 
 // ---------------------------------------------------------------- frameworks
 
 export const frameworks = [
   { name: 'SwiftUI', note: 'iOS development' },
+  { name: 'WidgetKit', note: 'Lilo interactive widget' },
+  { name: 'AppIntents', note: 'Lilo widget nudges' },
   { name: 'ARKit', note: 'ARsemble' },
-  { name: 'Core ML', note: 'machine learning' },
+  { name: 'CoreML', note: 'machine learning' },
   { name: 'Vision', note: 'computer vision' },
   { name: 'Speech', note: 'speech recognition' },
-  { name: 'Foundation Models', note: 'on-device AI' },
-  { name: 'WidgetKit', note: 'Home Screen widgets' },
+  { name: 'FoundationModels', note: 'on-device AI · Hello Greta' },
   { name: 'SwiftData', note: 'data persistence' },
-  { name: 'AVFAudio', note: 'audio interaction' },
+  { name: 'AVFoundation', note: 'Cronch audio' },
 ]
 
 export const toolGroups = [
   {
     label: 'iOS',
     value:
-      'Swift · SwiftUI · UIKit · ARKit · Core ML · Vision · Speech · Foundation Models · WidgetKit · SwiftData · AVFAudio',
+      'Swift · SwiftUI · UIKit · WidgetKit · App Intents · APNs · ARKit · Core ML · Vision · Speech · Foundation Models · SwiftData · AVFoundation',
   },
   {
-    label: 'AI & machine learning',
+    label: 'Data, AI & machine learning',
     value:
-      'Python · TensorFlow · Scikit-learn · OpenCV · Pandas · NumPy · NLP · LLM · RAG',
+      'Python · SQL · Excel · pandas · NumPy · scikit-learn · XGBoost · TensorFlow · OpenCV · NLP · LLM · RAG',
   },
   {
-    label: 'Web development',
+    label: 'Web & backend',
     value:
-      'React.js · Tailwind CSS · JavaScript · Laravel · Flask · MySQL',
+      'React.js · Vite · Tailwind CSS · JavaScript · Flask · Laravel · MySQL · Supabase · Cloudflare R2',
   },
   {
-    label: 'Tools & practices',
+    label: 'Product, tools & practices',
     value:
-      'Xcode · Git · GitHub · Figma · MVVM · Swift Concurrency · User Testing · Human Interface Guidelines',
+      'PRD & SDD · System design · Xcode · Git · GitHub · Figma · Jira · Mixpanel · MVVM · Swift Concurrency · User Testing · Human Interface Guidelines',
   },
 ]
 

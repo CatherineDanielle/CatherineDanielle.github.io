@@ -45,15 +45,17 @@ export default function ProjectDetail({ id }) {
           </div>
         </header>
 
-        <div className="d-hero">
-          <Placeholder
-            src={project.image}
-            alt={`${project.title} screenshot`}
-            hint={project.shot}
-            fit={project.imageFit || 'cover'}
-            shape="wide"
-          />
-        </div>
+        {project.image && (
+          <div className="d-hero">
+            <Placeholder
+              src={project.image}
+              alt={`${project.title} screenshot`}
+              hint={project.shot}
+              fit={project.imageFit || 'cover'}
+              shape="wide"
+            />
+          </div>
+        )}
 
         <div className="d-body">
           <div className="d-main">
@@ -91,14 +93,16 @@ export default function ProjectDetail({ id }) {
               <div className="d-meta-k">Built with</div>
               <div className="d-meta-v">{project.tags.join(' · ')}</div>
             </div>
-            <div className="d-meta">
-              <div className="d-meta-k">Links</div>
-              <div className="links">
-                {Object.entries(project.links).map(([k, url]) => (
-                  <LinkSlot key={k} label={k} url={url} />
-                ))}
+            {Object.keys(project.links || {}).length > 0 && (
+              <div className="d-meta">
+                <div className="d-meta-k">Links</div>
+                <div className="links">
+                  {Object.entries(project.links).map(([k, url]) => (
+                    <LinkSlot key={k} label={k} url={url} />
+                  ))}
+                </div>
               </div>
-            </div>
+            )}
           </aside>
         </div>
 

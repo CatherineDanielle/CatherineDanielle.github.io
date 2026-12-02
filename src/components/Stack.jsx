@@ -4,7 +4,7 @@ import CodeWindow from './CodeWindow.jsx'
 
 export default function Stack() {
   return (
-    <Section id="stack" tinted label="Apple frameworks" title="Eight, in real project work.">
+    <Section id="stack" tinted label="Apple frameworks" title="Ten, in real project work.">
       <CodeWindow file="Frameworks.swift">
         <div className="imports">
           {frameworks.map((f) => (
